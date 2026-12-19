@@ -8,4 +8,4 @@ CEO @ **Thealon Studios** — building BIAH 2027, the Bangladesh International A
 - Learning: Python, pandas, machine learning
 - Previously: Virgin Group (London), PwC (UK & US)
 
-[thealon.studio](https://thealon.studio)
+[thealon.studio](https://thealon.studio/) · [biah2027.com](https://biah2027.com/)
